@@ -37,6 +37,6 @@
 
 ## Contents
 * [Rules](rules.md)
-* [Log - click here to see my progress](log.md)
+* [Log - il mio diario dei progressi](log.md)
 * [FAQ](FAQ.md)
 * [Resources](resources.md)

@@ -36,6 +36,6 @@
 
 ## Spis Treści
 * [Regulamin](regulamin.md)
-* [Log - kliknij tutaj aby zobaczyć mój progres](log.md)
+* [Log - Log mojego progresu](log.md)
 * [FAQ (często zadawane pytania)](FAQ-pl.md)
 * [Materiały](materiały.md)

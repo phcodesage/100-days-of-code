@@ -36,6 +36,6 @@
 
 ## Contingut
 * [Regles](rules.md)
-* [Log - clica aquí per veure el meu progrés](log.md)
+* [Log - veure el meu progrés](log.md)
 * [FAQ](FAQ.md)
 * [Recursos](resources.md)

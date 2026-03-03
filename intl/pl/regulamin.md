@@ -24,6 +24,6 @@
 
 ## Contents
 * [Regulamin](regulamin.md)
-* [Log - click here to see my progress](log.md)
+* [Log - View my progress](log.md)
 * [FAQ (często zadawane pytania)](FAQ-pl.md)
 * [Materiały](materiały.md)

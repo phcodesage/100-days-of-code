@@ -23,6 +23,6 @@
 
 ## Зміст
 * [Rules](rules.md)
-* [Log - click here to see my progress](log.md)
+* [Log - View my progress](log.md)
 * [FAQ](FAQ.md)
 * [Resources](resources.md)

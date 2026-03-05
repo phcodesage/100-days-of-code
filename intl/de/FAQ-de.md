@@ -36,6 +36,6 @@
 
 ## Inhalt
 * [Regeln](regeln.md)
-* [Log - klicke hier, um meinen Fortschritt zu sehen](log-de.md)
+* [Logbuch - Hier können Sie meine Fortschritte einsehen](log-de.md)
 * [FAQ](FAQ-de.md)
 * [Quellen](quellen.md)

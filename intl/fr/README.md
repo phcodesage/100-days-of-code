@@ -2,7 +2,7 @@
 
 ## Contenu
 * [Règles](regles.md)
-* [Log - cliquez ici pour voir ma progression](log.md)
+* [Log - voir ma progression](log.md)
 * [FAQ](FAQ-fr.md)
 * [Ressources](resources-fr.md)
 

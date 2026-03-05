@@ -23,6 +23,6 @@ June 25th, 2016. [PUT YOUR DATE HERE]
 
 ## Contents
 * [Rules](rules.md)
-* [Log - click here to see my progress](log.md)
+* [See my progress log](log.md)
 * [FAQ](FAQ.md)
 * [Resources](resources.md)

@@ -1,0 +1,3 @@
+## 2026-03-15 - Improving Accessibility with Descriptive Links and Alt Text
+**Learning:** Non-descriptive links like "click here" and generic image alt text like "image" or "Screenshot" are common accessibility barriers in documentation-heavy repositories. They fail to provide context for screen reader users and make the content harder to navigate.
+**Action:** Always use descriptive link text that explains the destination or action (e.g., "View my progress in the log" instead of "click here"). Provide specific alt text for images based on their content and surrounding context (e.g., "Screenshot of Cat Photo App project").

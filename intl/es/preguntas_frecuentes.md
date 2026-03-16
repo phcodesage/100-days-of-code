@@ -1,7 +1,7 @@
 ## Preguntas frecuentes
 
 **P:** ¿Cómo me pongo en contacto con las otras personas que también están haciendo este reto?  
-**R:** La mejor manera de contactar es usar la lista de recursos disponibles en el sitio oficial 100DaysOfCode: www.100DaysOfCode.com/connect Además, hay una enlace de invitación al canal de Slack aquí https://tinyurl.com/y73urlup
+**R:** La mejor manera de contactar es usar la lista de recursos disponibles en el sitio oficial 100DaysOfCode: www.100DaysOfCode.com/connect Además, hay un [enlace de invitación al canal de Slack](https://tinyurl.com/y73urlup)
 
 Busque por #100DaysOfCode en Twitter, o únase [al sala 100DaysOfCode en Gitter](https://gitter.im/Kallaway/100DaysOfCode) — no necesitaa una invitación, cualquier persona puede unir. Además siga [@\_100DaysOfCode](https://twitter.com/_100DaysOfCode) en Twitter mantener el contacto con la comunidad.
 
@@ -37,6 +37,6 @@ No se preocupe si obtiene un punto en GitHub en ese día en particular. Sí, es 
 ## Tabla de contenidos
 
 * [Reglas](reglas.md)
-* [Diario - haga clic aquí para ver mi progreso](diario.md)
+* [Ver mi progreso en el diario](diario.md)
 * [Preguntas frecuentes](preguntas_frecuentes.md)
 * [Recursos](recursos.md)

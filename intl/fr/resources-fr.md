@@ -39,6 +39,6 @@
 
 ## Contenu
 * [Règles](regles.md)
-* [Log - click here to see my progress](log.md)
+* [View my progress in the log](log.md)
 * [FAQ](FAQ-fr.md)
 * [Resources](resources-fr.md)

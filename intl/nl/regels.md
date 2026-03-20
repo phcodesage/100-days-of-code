@@ -22,6 +22,6 @@
 
 ## Inhoud
 * [Regels](regels.md)
-* [Log - klik hier om mijn voortgang te zien](log-nl.md)
+* [Bekijk mijn voortgang in het logboek](log-nl.md)
 * [FAQ](FAQ-nl.md)
 * [Bronnen](bronnen.md)

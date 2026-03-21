@@ -1,0 +1,3 @@
+## 2024-05-15 - Improving Accessibility in Multilingual Documentation
+**Learning:** In multilingual repositories, accessibility anti-patterns like "click here" often propagate across all translations. These non-descriptive links are a major barrier for screen reader users and diminish the overall UX. Additionally, screenshots in logs frequently lack alt text or contain UI artifacts like "Cancel changes" from the capture process.
+**Action:** Use global search (`grep`) to identify non-descriptive link patterns across all localization directories. Replace them with descriptive, context-aware labels in the appropriate language. When updating logs, infer image descriptions from surrounding text and prune any incidental UI artifacts from the Markdown.

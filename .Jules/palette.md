@@ -1,0 +1,3 @@
+## 2025-03-22 - Accessibility Anti-patterns in Multilingual Repositories
+**Learning:** In multilingual repositories, accessibility anti-patterns like non-descriptive link text ("click here") often propagate across translations as they are frequently copied from the original English source. Additionally, Markdown logs can contain UI interaction artifacts (e.g., "Cancel changes") if they are generated via UI-assisted logging tools.
+**Action:** When auditing for accessibility, use global pattern searches (grep) to identify common non-descriptive phrases across all language directories. Always check for and remove common UI artifacts in log files.

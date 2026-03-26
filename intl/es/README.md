@@ -3,7 +3,7 @@
 ## Tabla de contenidos
 
 * [Reglas](reglas.md)
-* [Diario - haga clic aquí para ver mi progreso](diario.md)
+* [Diario - ver mi progreso en el diario](diario.md)
 * [Preguntas frecuentes](preguntas_frecuentes.md)
 * [Recursos](recursos.md)
 

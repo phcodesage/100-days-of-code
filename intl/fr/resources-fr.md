@@ -39,6 +39,6 @@
 
 ## Contenu
 * [Règles](regles.md)
-* [Log - click here to see my progress](log.md)
+* [Log - voir ma progression dans le journal](log.md)
 * [FAQ](FAQ-fr.md)
 * [Resources](resources-fr.md)

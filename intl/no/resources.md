@@ -43,6 +43,6 @@
 ## Innhold
 
 * [Regler](rules.md)
-* [Logg - click here to see my progress](log.md)
+* [Logg - se fremgangen min i loggen](log.md)
 * [FAQ](FAQ.md)
 * [Ressurser](resources.md)

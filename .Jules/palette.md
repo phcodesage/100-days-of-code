@@ -1,0 +1,3 @@
+## 2025-05-14 - Consistency in Multilingual Markdown Repositories
+**Learning:** Accessibility anti-patterns (like "click here" links) and broken relative navigation paths often propagate and persist across multiple language translations in pure Markdown repositories. These issues are easily missed without a holistic audit of all localized files.
+**Action:** When improving UX/Accessibility in a localized project, use global pattern searches (grep) across all `intl/` directories to ensure fixes are applied consistently. Specifically, verify that cross-language navigation links use correct relative paths (e.g., `../lang/`) rather than absolute-style paths.

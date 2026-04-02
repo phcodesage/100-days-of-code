@@ -47,6 +47,6 @@
 ## Innhold
 
 * [Regler](rules.md)
-* [Logg - trykk her for å se fremgangen min](log.md)
+* [Se fremgangen min i loggen](log.md)
 * [FAQ](FAQ.md)
 * [Ressurser](resources.md)

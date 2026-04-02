@@ -3,13 +3,13 @@
 ## Innhold
 
 * [Regler](rules.md)
-* [Logg - trykk her for å se fremgangen min](log.md)
+* [Se fremgangen min i loggen](log.md)
 * [FAQ](FAQ.md)
 * [Ressurser](resources.md)
 
 ## Oversettelser
 
-[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md)– [nederlands](../nl/README.md) – [norsk](README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md)– [nederlands](../nl/README.md) – [norsk](README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 Hvis du vil bidra med oversetting av innhold/regler i ditt språk, lag en pull request (eller send meg en DM på Twitter @ka11away), og legg til en undermappe i 'intl'-mappen med de oversatte filene.
 

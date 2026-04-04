@@ -37,6 +37,6 @@
 
 ## Sadržaj
 * [Pravila](rules-sr.md)
-* [Dnevnik - kliknite ovdje da vidite moj napredak](log-sr.md)
+* [Pogledaj moj napredak u dnevniku](log-sr.md)
 * [FAQ](FAQ-sr.md)
 * [Resursi](resources-sr.md)

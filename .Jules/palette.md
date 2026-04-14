@@ -1,0 +1,3 @@
+## 2025-05-14 - Consistency in Accessibility Across Localizations
+**Learning:** In multilingual repositories, accessibility anti-patterns like non-descriptive "click here" links often propagate through translations. Fixing them in the source language is only half the battle; they must be addressed globally across all localized versions to ensure a consistent experience for all users. Similarly, UI artifacts from logging tools (like "Cancel changes" in Markdown logs) can persist if not carefully reviewed.
+**Action:** When identifying a UX or accessibility issue in a localized project, always perform a global search (grep) across all translation directories to identify and fix the same pattern consistently.

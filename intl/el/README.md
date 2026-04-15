@@ -3,12 +3,12 @@
 ## Περιεχόμενα
 
 * [Κανόνες](rules-el.md)
-* [Ημερολόγιο - κλίκαρε εδώ για να δεις την πρόοδό μου](log-el.md)
+* [Ημερολόγιο - Δείτε την πρόοδο μου στο ημερολόγιο](log-el.md)
 * [FAQ](FAQ-el.md)
 * [Πόροι](resources-el.md)
 
 ## Μεταφράσεις
-[español](/intl/es/README.md) – [français](/intl/fr/FAQ-fr.md) – [polski](/intl/pl/README.md) - [русский](/intl/ru/README-ru.md) - [português do Brasil](/intl/pt-br/LEIAME.md) – [deutsch](/intl/de/README.md) – [українська](/intl/ua/README-ua.md) – [한국어](/intl/ko/README-ko.md) – [中文](/intl/ch/README.md) - [ελληνικά](/intl/el/README.md) - [srpski](intl/sr/README-sr.md) – [nederlands](intl/nl/README.md)
+[español](../es/README.md) – [français](../fr/README.md) – [polski](../pl/README.md) - [русский](../ru/README-ru.md) - [português do Brasil](../pt-br/LEIAME.md) – [deutsch](../de/README.md) – [українська](../ua/README-ua.md) – [한국어](../ko/README-ko.md) – [中文](../ch/README.md) - [ελληνικά](../el/README.md) - [srpski](../sr/README-sr.md) – [nederlands](../nl/README.md)
 
 Αν θέλεις να βοηθήσεις προσφέροντας μια μετάφραση του περιεχομένου/των κανόνων σε κάποια γλώσσα που ξέρεις, κάνε ένα pull request (ή στείλε μου ένα προσωπικό μήνυμα στο Twitter @ka11away), προσθέτοντας έναν υπό-φάκελο στον φάκελο « intl » με τα αρχεία που μετέφρασες.
 

@@ -8,12 +8,12 @@ Note: Я заранее извиняюсь но я не смог перевес�
 
 Дополнительные ресурсы ниже (ссылки) будут переведены вскоре :)
 * [Правила](rules.md)
-* [Log - нажмите сюда чтобы увидеть свой прогресс](log.md)
+* [Просмотревший мой прогресс в журнале](log.md)
 * [Часто Задаваемые Вопросы](FAQ.md)
 * [Ресурсы](resources.md)
 
 ## Translations
-[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 
 ## Если вы решили присоединиться к чалленджу:

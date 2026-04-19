@@ -1,0 +1,3 @@
+## 2026-04-19 - Standardizing Descriptive Navigation and Image Accessibility
+**Learning:** Accessibility anti-patterns like "click here" and generic image alt text (e.g., "![image]") frequently propagate across multilingual documentation via templates and copy-pasting. Standardizing these into descriptive, localized patterns significantly improves the experience for screen reader users and enhances overall navigation clarity.
+**Action:** When working with multilingual repositories, use global pattern searches (grep) to identify and replace non-descriptive link text and generic alt text across all translation directories to ensure consistent accessibility.

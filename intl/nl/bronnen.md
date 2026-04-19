@@ -35,6 +35,6 @@
 
 ## Inhoud
 * [Regels](regels.md)
-* [Log - klik hier om mijn voortgang te zien](log-nl.md)
+* [Log - bekijk mijn voortgang in het log](log-nl.md)
 * [FAQ](FAQ-nl.md)
 * [Bronnen](bronnen.md)

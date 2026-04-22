@@ -3,17 +3,17 @@
 ## 目录
 
 * [规则](rules.md)
-* [日志 - 点击这里查看我的进展](log.md)
+* [在日志中查看我的进展](log.md)
 * [常见问题及回答](FAQ.md)
 * [资源](resources.md)
 
 ## Translations
-[বাংলা](../bn/README.md) - [中文](README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 ## 如果你已经决定要加入：
 
 0.  查看 #100DaysOfCode 运动的[官方网站](http://100daysofcode.com/)。与其他人在这些平台上建立联系：www.100DaysOfCode.com/connect
-    除此之外，这是 100DaysOfCode Slack channel的邀请[链接](https://www.100daysofcode.com/slack)。
+    除此之外，这是 [100DaysOfCode Slack channel的邀请链接](https://www.100daysofcode.com/slack)。
 1.  阅读 [加入 #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4)
 1.  Fork这个repo并且每天更新[日志](log.md)，或者[R1日志](r1-log.md) （R1是round 1，即第一轮）。[例子](https://github.com/Kallaway/100-days-kallaway-log)。
 1.  **在之后的100天，每天至少写一个小时的代码。**

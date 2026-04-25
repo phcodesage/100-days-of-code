@@ -37,6 +37,6 @@
 
 ## Зміст
 * [Rules](rules.md)
-* [Log - click here to see my progress](log.md)
+* [Log - View my progress in the log](log.md)
 * [FAQ](FAQ.md)
 * [Resources](resources.md) 

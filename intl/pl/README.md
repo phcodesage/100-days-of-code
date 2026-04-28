@@ -2,7 +2,7 @@
 
 ## Spis Treści
 * [Regulamin](regulamin.md)
-* [Log - kliknij tutaj aby zobaczyć mój progres](log.md)
+* [Zobacz moje postępy w dzienniku](log.md)
 * [FAQ (często zadawane pytania)](FAQ-pl.md)
 * [Materiały](materiały.md)
 

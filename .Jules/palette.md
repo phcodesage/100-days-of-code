@@ -1,0 +1,3 @@
+## 2025-05-15 - [Link Descriptiveness in Multilingual Repositories]
+**Learning:** Bulk text replacements for accessibility (e.g., replacing "click here") in CJK languages (Chinese, Japanese, Korean) often introduce grammatical redundancy when the surrounding prose already contains introductory words like "link" or "invite". Additionally, repository-wide accessibility fixes in translated documentation quickly exceed 50-line PR limits.
+**Action:** When performing bulk accessibility updates, manually review CJK translations for sentence flow and prioritize root documentation files if strict line constraints are active.

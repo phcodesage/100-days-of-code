@@ -27,6 +27,6 @@
 ## Conteúdo
 
 * [Regras](regras.md)
-* [Log - clique aqui para ver meu progresso](log.md)
+* [Ver meu progresso no log](log.md)
 * [LEIA-ME](LEIAME.md)
 * [Recursos](recursos.md)

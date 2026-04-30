@@ -1,0 +1,3 @@
+## 2025-05-14 - Global Accessibility and Navigation Audit
+**Learning:** In multilingual repositories, accessibility anti-patterns (like "click here") and broken navigation links tend to propagate across all translation files. A fix in the root documentation should be followed by a global audit of the `intl/` directory to ensure parity and fix environment-specific path issues (e.g., absolute vs relative paths).
+**Action:** When fixing a UX pattern in root docs, always run a global grep for the same pattern in all localized subdirectories and verify that cross-language navigation links use correct relative paths.

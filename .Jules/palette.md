@@ -1,0 +1,3 @@
+## 2025-05-14 - Repository-wide Accessibility Sanitization
+**Learning:** Accessibility anti-patterns like "click here" tend to proliferate across all localized versions of documentation in multilingual repositories. A single root-level fix is insufficient; a comprehensive sweep using multi-language patterns is necessary to ensure an inclusive experience for all users, regardless of their primary language.
+**Action:** When identifying a UX/accessibility issue in a localized project, always use global search (grep) to find similar patterns across all translation directories and apply fixes systematically using descriptive, localized language.

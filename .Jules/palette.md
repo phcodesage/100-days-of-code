@@ -1,0 +1,3 @@
+## 2025-05-14 - Localized Accessibility Descriptive Links
+**Learning:** Accessibility improvements like replacing non-descriptive "click here" links must be localized to the target language within translation directories to maintain value for non-English speakers. Simply fixing the root English files leaves an inconsistent and less accessible experience for the international community.
+**Action:** When performing global UX/a11y cleanups, always use grep to identify propagation of the anti-pattern across all localized subdirectories and apply equivalent descriptive phrases in the target languages.

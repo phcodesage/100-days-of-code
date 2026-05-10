@@ -36,6 +36,6 @@ Wszyscy mamy inne obowiązki, plany i problemy więć twarde trzymanie się dane
 
 ## Spis Treści
 * [Regulamin](regulamin.md)
-* [Log - kliknij tutaj aby zobaczyć mój progres](log.md)
+* [Log - Zobacz moje postępy w dzienniku](log.md)
 * [FAQ (często zadawane pytania)](FAQ-pl.md)
 * [Materiały](materiały.md)

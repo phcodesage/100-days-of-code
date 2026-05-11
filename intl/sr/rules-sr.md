@@ -23,6 +23,6 @@ Jun 25., 2016. [UNESITE VAŠ DATUM OVDJE]
 
 ## Sadržaj
 * [Pravila](rules-sr.md)
-* [Dnevnik - kliknite ovdje da vidite svoj napredak](log-sr.md)
+* [Dnevnik - Pogledajte moj napredak u dnevniku](log-sr.md)
 * [FAQ](FAQ-sr.md)
 * [Resursi](resources-sr.md)

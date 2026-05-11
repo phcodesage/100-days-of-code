@@ -1,0 +1,3 @@
+## 2025-05-14 - Repository-wide Accessibility Clean-up
+**Learning:** In documentation-heavy repositories, accessibility anti-patterns like "click here" and non-descriptive links often propagate across all localized translations. Automated link normalization must account for the local context and grammar to avoid introducing redundancy or incorrect punctuation.
+**Action:** Use global pattern searches (grep) to identify common anti-patterns in all localization directories and apply context-aware descriptive replacements. Ensure that navigation links in subdirectories use relative paths for cross-environment portability.

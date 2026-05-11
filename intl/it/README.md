@@ -2,20 +2,20 @@
 
 ## Contenuti
 * [Regole](rules.md)
-* [Log - guarda i miei progressi](log.md)
+* [Log - Vedi i miei progressi nel log](log.md)
 * [FAQ](FAQ.md)
 * [Risorse](resources.md)
 
 
 ## Traduzioni
-[বাংলা](intl/bn/README.md) - [中文](intl/ch/README.md) - [deutsch](intl/de/README.md) - [español](intl/es/README.md) – [français](intl/fr/README.md) – [italiano](intl/it/README.md) – [日本語](intl/ja/README.md) - [한국어](intl/ko/README-ko.md) – [nederlands](intl/nl/README.md) – [norsk](intl/no/README.md) – [polski](intl/pl/README.md) - [português do Brasil](intl/pt-br/LEIAME.md) - [русский](intl/ru/README-ru.md) – [українська](intl/ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [italiano](../it/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) – [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 Se vuoi aiutare fornendo una traduzione dei contenuti e delle regole in una lingua che conosci, manda una pull request (o un DM su Twitter a @ka11away), aggiungi una cartella alla folder 'intl' con i file della traduzione.
 
 ## Se decidi di joinare:
 
 0.  Visita [il Sito Ufficiale](http://100daysofcode.com/) del movimento #100DaysOfCode. Contatta gli altri su una piattaforma a tua scelta di questa lista: www.100DaysOfCode.com/connect
-    Oppure anche, [qui](https://www.100daysofcode.com/slack) c'è un invito per il canale Slack di 100DaysOfCode
+    Oppure anche, qui c’è un [link per l’invito al canale Slack di 100DaysOfCode](https://www.100daysofcode.com/slack)
 1.  Leggi [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4)
 2.  Forka questo repository e attieniti al [Log](log.md) o, in alternativa, a quello più veloce [R1 Log](r1-log.md) (R1 sta per Round 1) giornalmente. [Esempio](https://github.com/Kallaway/100-days-kallaway-log).
 3.  **Programma almeno un ora al giorno per i prossimi 100 giorni.**

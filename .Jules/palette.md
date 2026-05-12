@@ -1,0 +1,3 @@
+## 2025-05-14 - Normalizing Localized Navigation Paths
+**Learning:** In multilingual repositories with deep directory structures (like `intl/[lang]/`), relative links in navigation bars often break when using absolute-style paths (e.g., `intl/fr/README.md`) or incorrect targets (e.g., linking to an FAQ instead of a README). Normalizing these to relative paths (`../fr/README.md`) and ensuring self-references are local (`README.md`) significantly improves navigability across different hosting environments.
+**Action:** Always verify cross-language navigation links in localized subdirectories and prioritize relative path normalization to ensure a consistent user journey regardless of the entry point.

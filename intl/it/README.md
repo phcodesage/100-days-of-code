@@ -2,7 +2,7 @@
 
 ## Contenuti
 * [Regole](rules.md)
-* [Log - guarda i miei progressi](log.md)
+* [Vedi i miei progressi nel log](log.md)
 * [FAQ](FAQ.md)
 * [Risorse](resources.md)
 

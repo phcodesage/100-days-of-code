@@ -3,7 +3,7 @@
 ## Continguts
 
 * [Regles](rules.md)
-* [Log - Clica aquí per veure el meu progrés](log.md)
+* [Mira el meu progrés al log](log.md)
 * [FAQ](FAQ.md)
 * [Recursos](resources.md)
 

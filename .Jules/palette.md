@@ -1,0 +1,3 @@
+## 2025-05-14 - [Link Accessibility in Translations]
+**Learning:** Non-descriptive links like "click here" are frequently found in translated documentation, often as a result of literal translation or legacy patterns. These links are detrimental to screen reader users and general usability. When improving accessibility in a multilingual repository, it is crucial to use localized descriptive phrases rather than applying an English replacement across all files.
+**Action:** When performing repository-wide accessibility cleanups on links, ensure that replacement text is accurately localized for each language directory to maintain value for non-English speakers.

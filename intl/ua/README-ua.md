@@ -7,12 +7,12 @@ Note: Якщо ви бажаєте допомогти більшій кільк�
 
 Додаткові ресурси нижче (посилання) будуть переведені незабаром :)
 * [Правила](rules.md)
-* [Log - натисніть сюди, щою побачити свій прогрес](log.md)
+* [Переглянути мій прогрес у журналі](log.md)
 * [Поширені Запитання](FAQ.md)
 * [Ресурси](resources.md)
 
 ## Translations
-[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](README.md) - [srpski](../sr/README-sr.md)
 
 
 ## Якщо ви вирішили приєднатися до челленджу:
@@ -20,9 +20,7 @@ Note: Якщо ви бажаєте допомогти більшій кільк�
 0. Зайдіть та почитайте офіційний  сайт спільноти (руху), яка зросла навколо #100DaysOfCode челленджу: [Офіційний сайт]
 (http://100daysofcode.com/).
 Також, знайдіть друзів і однодумців на будь якій іншій платформі зі [списку](http://www.100DaysOfCode.com/connect).
-Також, ось [посилання із запрошенням]
-(https://www.100daysofcode.com/slack)
-на офіційну Slack спільноту #100DaysOfCode.
+Також, ось [посилання із запрошенням на офіційну Slack спільноту #100DaysOfCode](https://www.100daysofcode.com/slack).
 
 1. Прочитайте статтю, з якої все почалося. Вона на англійській, але, вона коротка та, в основному, написана простими реченнями: [Приєднуйся до #100DaysOfCode]
 (https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4) (Якщо, щось буде незрозуміло - напишіть мені повідомлення в твіттер @ka11away,

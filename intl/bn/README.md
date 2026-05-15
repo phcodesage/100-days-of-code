@@ -2,19 +2,19 @@
 
 ## সূচীপত্র
 * [নিয়মাবলী](rules.md)
-* [লগ - আমার অগ্রগতি দেখতে এখানে ক্লিক করুন](log.md)
+* [লগ-এ আমার অগ্রগতি দেখুন](log.md)
 * [সজিপ্র](FAQ.md)
 * [রিসোর্সসমূহ](resources.md)
 
 ## অনুবাদ
-[বাংলা](README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 আপনি যদি আপনার ভাষায় বিষয়বস্তু ও নিয়মাবলী অনুবাদ করে সাহায্য করতে আগ্রহী হন, তাহলে 'intl' ফোল্ডারের ভেতর একটি সাব-ফোল্ডার তৈরী করুন এবং আপনার অনুবাদকৃত ফাইল সেখানে রাখুন। এরপর একটি pull রিকোয়েষ্ট করুন (অথবা টুইটারে আমাকে DM করুন @ka11away)
 
 ## আপনি যদি অংশগ্রহন করতে চানঃ
 
 1. #100DaysOfCode এর [অফিসিয়াল ওয়েবসাইট](http://100daysofcode.com/) ভিজিট করুন। এই তালিকা থেকে আপনার পছন্দের কোন প্লাটফর্মে অন্যদের সাথে যুক্ত হোনঃ www.100DaysOfCode.com/connect
-  এছাড়াও, [এটি](https://www.100daysofcode.com/slack) 100DaysOfCode এর Slack channel এর ইনভাইটেশন লিংক।
+  এছাড়াও, এখানে [100DaysOfCode এর Slack channel এর ইনভাইটেশন লিঙ্ক](https://www.100daysofcode.com/slack)।
 2.  পড়ুন [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4)
 3.  এই repo টি Fork করুন এবং [দিনলিপিতে](log.md) অথবা বিকল্প হিসেবে [R1 Log](r1-log.md) (R1 দ্বারা Round 1 বোঝায়) এ প্রতিদিন commit করুন। [উদাহরন](https://github.com/Kallaway/100-days-kallaway-log)
 4.  **পরবর্তী ১০০ দিন প্রতিদিন কমপক্ষে ১ ঘন্টা কোড করুন**

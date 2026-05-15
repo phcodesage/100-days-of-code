@@ -8,17 +8,17 @@ Note: Я заранее извиняюсь но я не смог перевес�
 
 Дополнительные ресурсы ниже (ссылки) будут переведены вскоре :)
 * [Правила](rules.md)
-* [Log - нажмите сюда чтобы увидеть свой прогресс](log.md)
+* [Посмотреть мой прогресс в журнале](log.md)
 * [Часто Задаваемые Вопросы](FAQ.md)
 * [Ресурсы](resources.md)
 
 ## Translations
-[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](README.md) – [українська](../ua/README-ua.md) - [srpski](../sr/README-sr.md)
 
 
 ## Если вы решили присоединиться к чалленджу:
 
-0.  Зайдите и почитайте официальный сайт сообщества (движения) выросшего вокруг #100DaysOfCode чалленджа: [Официальный сайт](http://100daysofcode.com/) Также найдите друзей и единомышленников на любой другой платформе из [списка](http://www.100DaysOfCode.com/connect). Также, вот [ссылка с приглашением](https://www.100daysofcode.com/slack) на официальное Slack сообщество #100DaysOfCode.
+0.  Зайдите и почитайте официальный сайт сообщества (движения) выросшего вокруг #100DaysOfCode чалленджа: [Официальный сайт](http://100daysofcode.com/) Также найдите друзей и единомышленников на любой другой платформе из [списка](http://www.100DaysOfCode.com/connect). Также, вот [ссылка с приглашением на официальное Slack сообщество #100DaysOfCode](https://www.100daysofcode.com/slack).
 1.  Прочитайте статью с которой все началось - она на английском но она короткая и в основном написано простыми предложениями: [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4) (Если что то будет непонятно - напишите мне личное сообщение на твиттере @ka11away и я постараюсь помочь - можно на русском, я понимаю на нем :) )
 2. Сделайте форк (fork the repo) этого репозитория (чтобы у вас на гитхаб профиле появилась копия этого репозитория где вы сможете записывать свой прогресс каждый день). Добавляйте свои ежедневные апдейты в этот файл [Log (Дневник)](log.md) или на его альтернативную версию с упрощенным и ускоренным форматом: [(rapid) R1 Log](r1-log.md) (R1 значит Раунд 1) ежедневно. [Пример](https://github.com/Kallaway/100-days-kallaway-log).
 3.  **Писать код минимум 1 час в день каждый день в течение следующих 100 дней.**

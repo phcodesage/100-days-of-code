@@ -8,14 +8,14 @@
 * [Resursi](resources-sr.md)
 
 ## Prevodi
-[বাংলা](intl/bn/README.md) - [català](intl/ca/README.md) - [中文](intl/ch/README.md) - [deutsch](intl/de/README.md) - [español](intl/es/README.md) – [français](intl/fr/FAQ-fr.md) – [italiano](intl/it/README.md) – [日本語](intl/ja/README.md) - [한국어](intl/ko/README-ko.md) – [nederlands](intl/nl/README.md) – [norsk](intl/no/README.md) –  [polski](intl/pl/README.md) - [português do Brasil](intl/pt-br/LEIAME.md) - [русский](intl/ru/README-ru.md) – [українська](intl/ua/README-ua.md) - [ελληνικά](intl/el/README.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [català](../ca/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/README.md) – [italiano](../it/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [ελληνικά](../el/README.md) - [srpski](README-sr.md)
 
 Ako želite pomoći pružanjem prijevoda sadržaja/pravila na jeziku koji poznajete, podnesite pull request (ili me kontaktirajte na Twitteru @ka11away) dodajući pod-folder u folder 'intl' s datotekama prevoda.
 
 ## Ako ste se odlučili pridružiti:
 
 0.  Pogledajte [Zvanični sajt](http://100daysofcode.com/) za #100DaysOfCode promjene. Povežite se s drugima na platformi po vašem izboru s ove liste: www.100DaysOfCode.com/connect
-    Takođe, [ovdje](https://www.100daysofcode.com/slack) je pozivni link na 100DaysOfCode Slack kanal
+    Takođe, ovdje je [pozivni link na 100DaysOfCode Slack kanal](https://www.100daysofcode.com/slack)
 1.  Read [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4)
 2.  Fork-ujte ovaj repo i commit-ujte na [Dnevnik](log-sr.md) ili na alternativu, rapidan [R1 Dnevnik](r1-log-sr.md) (R1 znači Runda 1) dnevno. [Primjer](https://github.com/Kallaway/100-days-kallaway-log).
 3.  **Programirajte minimalno sat vremena svaki dan u narednih 100 dana.**

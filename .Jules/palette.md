@@ -1,0 +1,3 @@
+## 2025-05-14 - Repository-wide Accessibility and Navigation Cleanup
+**Learning:** In a multilingual repository with many localized documentation files, non-descriptive links ("click here") and broken absolute paths for navigation significantly degrade the user experience for both screen reader users and those browsing on different hosting platforms. Normalizing these to descriptive anchor text and relative paths requires a multi-faceted approach to maintain grammatical correctness in different languages.
+**Action:** Use Python scripts for bulk Regex-based replacements to handle multi-line links and different encoding/characters. Always verify localized prose flow when replacing anchor text in CJK languages to avoid abrupt noun-phrase endings.

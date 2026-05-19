@@ -1,0 +1,3 @@
+## 2025-05-14 - Enhancing Link Descriptiveness and Path Normalization
+**Learning:** Non-descriptive link text like "click here" or "here" significantly hinders accessibility for screen reader users and reduces overall scannability. Additionally, inconsistent pathing (mixing absolute-style and relative paths) in localized documentation creates maintenance overhead and broken navigation across different hosting environments.
+**Action:** Always prioritize descriptive anchor text that conveys the link's destination. When working with internationalization subdirectories, ensure all navigation links use relative paths to maintain portability and consistent behavior.

@@ -1,0 +1,3 @@
+## 2025-05-14 - [Improve Descriptive Links and Localized Navigation]
+**Learning:** Non-descriptive links like "click here" are common in older documentation and significantly hinder accessibility for screen reader users. Additionally, localized documentation often suffers from inconsistent navigation (e.g., links pointing to the wrong file type or incorrect relative paths) when not systematically audited.
+**Action:** Audit documentation for "click here" patterns and replace them with descriptive phrases. Ensure cross-language links point to the main entry point (README) of each language and use relative paths for portability.

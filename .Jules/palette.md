@@ -1,0 +1,3 @@
+## 2025-05-14 - Improve link descriptiveness and navigation consistency
+**Learning:** Replacing non-descriptive link text like "click here" with specific, actionable phrases (e.g., "View my progress in the log") significantly improves accessibility for screen reader users and enhances overall scannability for all users. In localized documentation, it's crucial to maintain this pattern and ensure cross-language links use relative paths for portability.
+**Action:** Always audit documentation for vague link anchors and replace them with text that describes the link's destination or purpose. Ensure navigation sections are consistent across all localized versions of the documentation.

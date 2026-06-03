@@ -1,0 +1,3 @@
+## 2025-05-14 - Descriptive Links and Path Normalization
+**Learning:** Using descriptive anchor text like "[invite link to the Slack channel]" instead of "[here]" improves accessibility for screen readers and makes the documentation more intuitive. Additionally, localized READMEs often have broken or absolute paths for language switching; using relative paths ensures better portability.
+**Action:** Always audit documentation for "click here" or "here" links and replace them with descriptive text. In multilingual projects, ensure cross-language links use relative paths consistent with the directory structure.

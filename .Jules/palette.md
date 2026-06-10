@@ -1,0 +1,3 @@
+## 2025-01-24 - Descriptive Links and Path Normalization in Documentation
+**Learning:** Non-descriptive link text like "click here" or "ici" reduces accessibility for screen reader users and makes documentation less intuitive. Localized documentation is particularly prone to broken relative links when subdirectories are involved, especially for less-frequently updated translations like Serbian (sr).
+**Action:** Always audit '## Contents' sections for descriptive link text and verify relative paths in translation files (intl/) to ensure they point to the correct subdirectory levels (e.g., using '../sr/' instead of 'intl/sr/').

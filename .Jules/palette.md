@@ -1,0 +1,3 @@
+## 2026-06-12 - Descriptive Links and I18n Considerations
+**Learning:** Using descriptive link text instead of generic "click here" or "here" significantly improves accessibility for screen reader users and makes the UI more intuitive. When applying these changes to a multilingual repository, it's critical to update all translations to maintain consistency and avoid regressions (like accidentally deleting translated content).
+**Action:** Always perform a repository-wide audit for non-descriptive link patterns in all supported languages. When fixing them, ensure the replacement text is culturally and grammatically appropriate for each language.

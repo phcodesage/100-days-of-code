@@ -2,16 +2,16 @@
 
 ## Contenu
 * [Règles](regles.md)
-* [Log - cliquez ici pour voir ma progression](log.md)
+* [Voir ma progression dans le journal](log.md)
 * [FAQ](FAQ-fr.md)
 * [Ressources](resources-fr.md)
 
 ## Translations
-[বাংলা](../bn/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](../fr/FAQ-fr.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [srpski](intl/sr/README-sr.md)
+[বাংলা](../bn/README.md) - [català](../ca/README.md) - [中文](../ch/README.md) - [deutsch](../de/README.md) - [español](../es/README.md) – [français](README.md) – [italiano](../it/README.md) – [日本語](../ja/README.md) - [한국어](../ko/README-ko.md) – [nederlands](../nl/README.md) – [norsk](../no/README.md) –  [polski](../pl/README.md) - [português do Brasil](../pt-br/LEIAME.md) - [русский](../ru/README-ru.md) – [українська](../ua/README-ua.md) - [ελληνικά](../el/README.md) - [srpski](../sr/README-sr.md)
 
 
 ## Vous avez décidé de vous inscrire:
-0. Faites un tour sur [le site officiel](http://100daysofcode.com/) des #100JoursDeCode. Rejoignez les autres participants sur la plateforme de votre choix figurant dans cette liste: www.100DaysOfCode.com/connect En outre, vous trouverez [ici](https://www.100daysofcode.com/slack) une invitation pour le canal slack 100JoursDeCode.
+0. Faites un tour sur [le site officiel](http://100daysofcode.com/) des #100JoursDeCode. Rejoignez les autres participants sur la plateforme de votre choix figurant dans cette liste: www.100DaysOfCode.com/connect En outre, vous trouverez ici une [invitation pour le canal slack 100JoursDeCode](https://www.100daysofcode.com/slack).
 1. Lisez [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4).
 2. Forkez ce repo and faites vos commits chaque jour dans le [log](log.md) ou dans le log rapide [R1 Log](r1-log.md) (R1 veut dire Round 1). [Exemple](https://github.com/Kallaway/100-days-kallaway-log).
 3. **Codez au minimum 1 heure par jour pendant 100 jours.**

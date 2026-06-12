@@ -37,6 +37,6 @@ Ne vous focalisez pas sur le fait d'avoir un point sur GitHub pour ce jour-là e
 
 ## Contenu
 * [Règles](regles.md)
-* [Journal - cliquez ici pour voir mes progrès](log.md)
+* [Voir mes progrès dans le journal](log.md)
 * [FAQ](FAQ-fr.md)
 * [Ressources](resources-fr.md)

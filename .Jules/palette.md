@@ -1,0 +1,3 @@
+## 2025-05-14 - Improve link descriptiveness and fix syntax in core docs
+**Learning:** Replacing non-descriptive links like "click here" with descriptive text (e.g., "View my progress in the log") significantly improves accessibility for screen reader users and makes navigation more intuitive. Additionally, auditing and fixing broken Markdown syntax (e.g., `(text)[url]` instead of `[text](url)`) is a simple yet high-impact UX win.
+**Action:** Always audit documentation for "link smell" and syntax errors. Ensure that links are self-descriptive and correctly formatted to maintain a professional and accessible interface.

@@ -1,0 +1,3 @@
+## 2025-05-15 - Broken Markdown Syntax and Descriptive Links
+**Learning:** Documentation files, especially in multilingual repositories with many contributors, frequently suffer from broken Markdown link syntax (reversed brackets/parentheses) and non-descriptive link text ("click here"). These issues significantly degrade accessibility for screen reader users and break basic navigation.
+**Action:** Audit Markdown files for reversed link syntax `(Text)[link.md]` and non-descriptive anchor text like "click here" or "here" to ensure functional and accessible documentation. Always normalize translation navigation lists across all localized READMEs.

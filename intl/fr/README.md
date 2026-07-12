@@ -2,7 +2,7 @@
 
 ## Contenu
 * [Règles](regles.md)
-* [Log - cliquez ici pour voir ma progression](log.md)
+* [Voir ma progression dans le journal](log.md)
 * [FAQ](FAQ-fr.md)
 * [Ressources](resources-fr.md)
 
@@ -11,7 +11,7 @@
 
 
 ## Vous avez décidé de vous inscrire:
-0. Faites un tour sur [le site officiel](http://100daysofcode.com/) des #100JoursDeCode. Rejoignez les autres participants sur la plateforme de votre choix figurant dans cette liste: www.100DaysOfCode.com/connect En outre, vous trouverez [ici](https://www.100daysofcode.com/slack) une invitation pour le canal slack 100JoursDeCode.
+0. Faites un tour sur [le site officiel](http://100daysofcode.com/) des #100JoursDeCode. Rejoignez les autres participants sur la plateforme de votre choix figurant dans cette liste: www.100DaysOfCode.com/connect En outre, vous trouverez une [invitation pour le canal slack 100JoursDeCode](https://www.100daysofcode.com/slack).
 1. Lisez [Join the #100DaysOfCode](https://medium.freecodecamp.com/join-the-100daysofcode-556ddb4579e4).
 2. Forkez ce repo and faites vos commits chaque jour dans le [log](log.md) ou dans le log rapide [R1 Log](r1-log.md) (R1 veut dire Round 1). [Exemple](https://github.com/Kallaway/100-days-kallaway-log).
 3. **Codez au minimum 1 heure par jour pendant 100 jours.**

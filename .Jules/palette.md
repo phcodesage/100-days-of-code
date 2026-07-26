@@ -1,0 +1,3 @@
+## 2024-07-26 - [Descriptive Link Text and Markdown Syntax in Documentation]
+**Learning:** Avoid non-descriptive anchor text like "click here" as it is highly non-accessible for screen reader users who rely on links list navigation. In pure Markdown repositories, check for syntax bugs like (Log)[log.md] and stray copy-paste UI artifacts (e.g. "Cancel changes" at the end of web editor uploads) to maintain high-quality readable user experience.
+**Action:** Always audit links across all core documents for descriptive text, proper syntax, and clean prose representation during documentation updates.

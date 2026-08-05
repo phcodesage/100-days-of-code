@@ -1,0 +1,3 @@
+## 2025-08-05 - Correcting non-accessible anchor text and broken markdown links
+**Learning:** Having descriptive link texts instead of generic words like 'click here' or 'link' significantly improves accessibility for screen-reader users, and ensuring correctly formatted Markdown links (avoiding reversed `(Text)[url]` syntax) prevents broken links and ensures smooth navigation.
+**Action:** Replace all 'click here' links in both core files and localization directories with descriptive texts (e.g. '[View my progress in the log](log.md)'). Ensure all instances of reversed Markdown links such as `(Log)[log.md]` or `(Log)[log-nl.md]` are fixed to standard `[Log](log.md)` or `[Log](log-nl.md)`.

@@ -1,0 +1,3 @@
+## 2024-08-13 - Non-Descriptive 'Click Here' Links & Reversed Link Syntax in Core Docs
+**Learning:** Overusing non-descriptive links (e.g., "[Log - click here to see my progress](log.md)") and reversed Markdown link syntax (e.g., "(Log)[log.md]") are frequent accessibility issues in repository documentation. Improving these to descriptive links (e.g., "[View my progress in the log](log.md)") enhances user accessibility, screen reader friendliness, and document quality.
+**Action:** Always scan for "click here" style links and reversed bracket syntax when updating core documentation files, replacing them with descriptive link labels and correct standard Markdown hyperlink formats.

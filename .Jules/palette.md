@@ -1,0 +1,3 @@
+## 2025-05-18 - Descriptive Link Text and Reversed Link Syntax in Core Docs
+**Learning:** In markdown-based documentation, links like `[Log - click here to see my progress](log.md)` violate accessibility guidelines by using non-descriptive 'click here' phrases for screen reader users. Additionally, reversed link syntax like `(Log)[log.md]` breaks standard markdown parsing. Standardizing link text to descriptive phrases like `[View my progress in the log](log.md)` improves both screen reader usability and visual clarity.
+**Action:** Always check core documentation (`README.md`, `rules.md`, `FAQ.md`, `resources.md`) for 'click here' anchor text and reversed `(Text)[URL]` syntax, updating them to descriptive markdown links.
